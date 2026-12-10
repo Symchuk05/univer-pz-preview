@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AtARK - практичні заняття, відео</title>
+<style>
+  :root{
+    --bg:#0e1117; --panel:#151a23; --line:#252d3a;
+    --text:#eef2f8; --muted:#9aa7b8; --green:#3ddc97; --blue:#4f9dff;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:16px; line-height:1.55;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:40px 20px 28px}
+  .eyebrow{color:var(--green);font-size:14px;font-weight:600;letter-spacing:.01em;margin:0 0 10px}
+  h1{font-size:30px;line-height:1.2;margin:0 0 10px;font-weight:650;letter-spacing:-.01em}
+  .lede{color:var(--muted);margin:0 0 28px;max-width:58ch}
+  .card{
+    background:var(--panel); border:1px solid var(--line); border-radius:12px;
+    padding:20px; margin:0 0 14px;
+  }
+  .card h2{font-size:19px;margin:0 0 4px;font-weight:600}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 14px}
+  .meta b{color:#c9d4e3;font-weight:500}
+  .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;min-height:44px;
+    padding:0 16px;border-radius:9px;text-decoration:none;
+    font-size:15px;font-weight:600;border:1px solid transparent;cursor:pointer;
+    font-family:inherit;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn-primary{background:var(--green);color:#08130e;border-color:var(--green)}
+  .btn-primary:hover{filter:brightness(1.06)}
+  .btn-ghost{background:transparent;color:var(--text);border-color:#354051}
+  .btn-ghost:hover{border-color:#4a576b;background:#1a212c}
+  .note{
+    display:flex;gap:10px;align-items:flex-start;margin-top:14px;
+    padding:12px 14px;border-left:3px solid #b7872f;background:#1b1a15;
+    color:#e7d9bb;font-size:14px;border-radius:0 8px 8px 0;
+  }
+  .note svg{width:18px;height:18px;flex:none;margin-top:1px;color:#e0b25a}
+  .desc{margin-top:16px}
+  .desc summary{cursor:pointer;color:var(--blue);font-size:14px;font-weight:500;min-height:44px;display:flex;align-items:center}
+  .desc pre{
+    white-space:pre-wrap;word-break:break-word;background:#0b0f15;border:1px solid var(--line);
+    border-radius:8px;padding:14px;font-size:14px;line-height:1.55;color:#c6d0de;margin:6px 0 0;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  footer{margin-top:28px;border-top:1px solid var(--line);padding-top:18px;color:var(--muted);font-size:14px}
+  @media (max-width:520px){
+    .wrap{padding:28px 16px 22px}
+    h1{font-size:25px}
+    .card{padding:16px}
+    .btn{width:100%;justify-content:center}
+  }
+  /* sdev badge */
+  .sdev-credit{display:flex;justify-content:center;align-items:center;width:100%;margin-top:16px;white-space:nowrap}
+  .sdev-glass-badge{--sdev-fg:#f8fafc;--sdev-bg:rgba(255,255,255,.04);--sdev-border:rgba(255,255,255,.12);
+    display:inline-flex;align-items:center;gap:7px;padding:6px 14px;min-height:44px;border:1px solid var(--sdev-border);
+    border-radius:9999px;background:var(--sdev-bg);color:var(--sdev-fg);font-size:12px;line-height:1;text-decoration:none;
+    white-space:nowrap;backdrop-filter:blur(28px) saturate(210%) contrast(108%);
+    box-shadow:inset 0 1px 1.2px rgba(255,255,255,.35),inset 0 -1.2px 1.8px rgba(0,0,0,.45),0 8px 24px -4px rgba(0,0,0,.4);
+    transition:background .28s,border-color .28s,transform .28s}
+  .sdev-glass-badge:hover{background:rgba(30,58,138,.4);border-color:rgba(96,165,250,.55);transform:translateY(-1.5px)}
+  .sdev-glass-badge__logo{width:14px;height:14px;flex:none}
+  .sdev-glass-badge__label{color:rgba(255,255,255,.48)}
+  .sdev-glass-badge__name{font-weight:600}
+  .sdev-glass-badge__arrow{color:rgba(96,165,250,.85)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <p class="eyebrow">Аналіз та рефакторинг коду - ПЗПІ-24-6</p>
+  <h1>Відео практичних занять</h1>
+  <p class="lede">Файли для завантаження на YouTube. ПЗ1 - з твоїм голосом, ПЗ2 - поки болванка без озвучки.</p>
+
+  <section class="card">
+    <h2>ПЗ1 - Code Convention</h2>
+    <p class="meta"><b>8:29</b> · 1920×1080 · 14,9 МБ · голос: твій запис, гучність вирівняна</p>
+    <div class="row">
+      <a class="btn btn-primary" href="AtARK_PZ1_CodeConvention_voice.mp4" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        Завантажити MP4
+      </a>
+      <a class="btn btn-ghost" href="AtARK_PZ1_CodeConvention_voice.mp4" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 8 7 4-7 4V8Z"/><circle cx="12" cy="12" r="9"/></svg>
+        Подивитись
+      </a>
+    </div>
+    <details class="desc">
+      <summary>Опис для YouTube</summary>
+      <pre>Практичне заняття №1 Code Convention, ПЗПІ-24-6 Симчук Ігор, варіант 14.
+
+00:00 Титул і мета
+00:33 Зміст
+01:01 Обрана мова: Python
+01:21 Структура проєкту
+01:49 Форматування коду
+02:17 Поганий приклад
+02:49 Іменування
+03:20 Коментарі та docstring
+03:50 Типізація та документація
+04:23 Добрий приклад
+04:57 Обробка помилок
+05:28 Тестування
+05:56 Автоматизація перевірок
+06:30 Приклад до і після
+07:13 Запуск і результат
+07:43 Висновки
+08:13 Джерела
+
+Дисципліна: Аналіз та рефакторинг коду. Харків, 2026.</pre>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>ПЗ2 - Refactoring Methods</h2>
+    <p class="meta"><b>7:45</b> · 1920×1080 · 5,1 МБ · німе відео, без голосу</p>
+    <div class="row">
+      <a class="btn btn-ghost" href="AtARK_PZ2_RefactoringMethods_template.mp4" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+        Завантажити болванку
+      </a>
+    </div>
+    <div class="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <span>Голосового для ПЗ2 у Telegram не було - прийшло тільки одне голосове, з позначкою «Атарк 1ПЗ». Надішли запис для ПЗ2, і я зберу фінальне відео так само, як ПЗ1.</span>
+    </div>
+    <details class="desc">
+      <summary>Опис для YouTube (для фінальної версії)</summary>
+      <pre>Практичне заняття №2 Refactoring Methods, ПЗПІ-24-6 Симчук Ігор, варіант 14.
+
+00:00 Мета і план
+00:30 План
+01:00 Рефакторинг і запахи коду
+01:45 Extract Method: проблема
+02:25 Extract Method: рішення
+03:10 Replace Temp with Query: проблема
+03:45 Replace Temp with Query: рішення
+04:25 Introduce Parameter Object: проблема
+05:00 Introduce Parameter Object: рішення
+05:45 Безпека змін та інструменти
+06:25 Результати перевірки
+06:55 Висновки
+07:25 Джерела
+
+Дисципліна: Аналіз та рефакторинг коду. Харків, 2026.</pre>
+    </details>
+  </section>
+
+  <footer>
+    Файли оновлено 10 грудня 2026.
+    <div class="sdev-credit">
+      <a class="sdev-glass-badge" href="https://s-dev.tech" target="_blank" rel="noopener noreferrer nofollow" title="SDEV Center - розробка цифрових екосистем та веб-рішень">
+        <img class="sdev-glass-badge__logo" src="sdev-logo.svg" alt="" width="14" height="14">
+        <span class="sdev-glass-badge__label">Розробка сайту -</span>
+        <span class="sdev-glass-badge__name">s-dev.tech</span>
+        <span class="sdev-glass-badge__arrow" aria-hidden="true">&#8599;</span>
+      </a>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
